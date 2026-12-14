@@ -12,6 +12,7 @@ littleparole-site/
 ├── shop.html         Catalogue (all products, with filters)
 ├── about.html        Your story
 ├── free.html         Free printable + email signup
+├── sayings.html      Illustrated sayings page (images in images/sayings/)
 ├── css/style.css     All the styling (colours, fonts, layout)
 ├── js/site.js        Builds the product cards + photo placeholders
 ├── data/products.json  THE product list (the only file you edit to add products)
@@ -120,7 +121,13 @@ Buy e.g. `littleparole.com` from any registrar, then in **Settings → Pages →
 
 ---
 
-## 9. Ideas for later
+## 9. Adding a new saying
+
+Export the page from your PDF as a JPG (landscape, ~1300 px wide), save it in `images/sayings/`, then in `sayings.html` copy one `<figure class="saying">…</figure>` block, paste it below the last one, and change the image path, the two phrases and the "Literally" line.
+
+---
+
+## 10. Ideas for later
 
 - **Ideas & resources pages** ("Italian names that work in English", illustrated sayings, how we use the routine wall). Copy `about.html`, rename it, write the content, and add it to the menu in every page. These are the pages most likely to bring visitors from Google over time.
 - **Auto-filled catalogue**: use your Etsy API key with a small Python script to regenerate `products.json` from your live listings, so you never update the site by hand. (Your `etsy_market_scan.py` already shows how to call the API.)
