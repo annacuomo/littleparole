@@ -154,13 +154,14 @@ h3 { font-size: 1.35rem; }
 .site-footer a { color: var(--muted); }
 
 /* ---------- sayings page ---------- */
-.sayings { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 26px; margin-top: 32px; }
+.sayings { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 22px; margin-top: 32px; }
 .saying { margin: 0; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
-.saying img { width: 100%; aspect-ratio: 1287 / 910; object-fit: cover; }
+.saying img { width: 100%; aspect-ratio: 1203 / 826; object-fit: cover; }
 .saying figcaption { padding: 14px 18px 18px; font-size: 1rem; }
 .saying figcaption strong { font-family: var(--serif); font-size: 1.15rem; font-weight: 500; }
 .saying figcaption em { font-family: var(--serif); font-size: 1.1rem; color: var(--pink); }
 .saying figcaption span { display: block; color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+.saying figcaption .note { color: var(--ink); font-size: 0.92rem; margin-top: 8px; line-height: 1.5; }
 .nav-links .short { display: none; }
 @media (max-width: 480px) {
   .nav-links .long { display: none; }
