@@ -1,0 +1,159 @@
+[
+  {
+    "title": "The Alphabet in Pictures",
+    "italian": "L'alfabeto illustrato",
+    "description": "26 pictures where every word starts with the same letter in English and Italian. The poster that started LittleParole.",
+    "category": "learning",
+    "price": "£3.50",
+    "image": "images/alphabet-pictures.jpg",
+    "url": "https://www.etsy.com/listing/4621616278/italian-english-picture-alphabet-poster",
+    "featured": true
+  },
+  {
+    "title": "Alphabet Poster Set",
+    "italian": "Alfabeto: set di poster",
+    "description": "The picture alphabet plus a simple letters alphabet, as a bundle.",
+    "category": "learning",
+    "price": "£4.75",
+    "image": "images/alphabet-set.jpg",
+    "url": "https://www.etsy.com/listing/4627412352/italian-english-alphabet-poster-set"
+  },
+  {
+    "title": "Simple Alphabet",
+    "italian": "L'alfabeto",
+    "description": "A clean letters-only alphabet chart in both languages.",
+    "category": "learning",
+    "price": "£2.50",
+    "image": "images/alphabet-simple.jpg",
+    "url": "https://www.etsy.com/listing/4619248410/printable-italian-english-alphabet"
+  },
+  {
+    "title": "First Concepts Set",
+    "italian": "Le prime parole",
+    "description": "Numbers 0–20, shapes and colours of the rainbow: three posters for a first learning wall.",
+    "category": "learning",
+    "price": "£5.75",
+    "image": "images/first-concepts.jpg",
+    "url": "https://www.etsy.com/listing/4620056486/italian-english-first-concepts-poster",
+    "featured": true
+  },
+  {
+    "title": "Numbers 1–10 with Animals",
+    "italian": "I numeri dall'1 al 10",
+    "description": "The picture-alphabet animals, ready to count.",
+    "category": "learning",
+    "price": "£2.50",
+    "image": "images/numbers-animals.jpg",
+    "url": "https://www.etsy.com/listing/4627648515/italian-english-numbers-poster-110-o"
+  },
+  {
+    "title": "Counting to 10",
+    "italian": "Contare fino al 10",
+    "description": "One whale, two cows, three sheep… one more animal on every row.",
+    "category": "learning",
+    "price": "£2.50",
+    "image": "images/counting.jpg",
+    "url": "https://www.etsy.com/listing/4628238779/italian-english-counting-poster-count-to"
+  },
+  {
+    "title": "Times Tables",
+    "italian": "Le tabelline",
+    "description": "Bilingual multiplication chart with animals, for slightly older kids.",
+    "category": "learning",
+    "price": "£2.50",
+    "image": "images/times-tables.jpg",
+    "url": "https://www.etsy.com/listing/4624646662/printable-italian-english-times-tables"
+  },
+  {
+    "title": "Daily Routine Set",
+    "italian": "La routine di ogni giorno",
+    "description": "Days, months, weather and feelings: four posters to start the day on their own, in two languages.",
+    "category": "routine",
+    "price": "£7.50",
+    "image": "images/daily-routine.jpg",
+    "url": "https://www.etsy.com/shop/LittleParole?search_query=daily+routine",
+    "featured": true
+  },
+  {
+    "title": "Days of the Week",
+    "italian": "I giorni della settimana",
+    "description": "School days and weekend, with a spot for a sticker to mark today.",
+    "category": "routine",
+    "price": "£2.50",
+    "image": "images/days.jpg",
+    "url": "https://www.etsy.com/shop/LittleParole?search_query=days+of+the+week"
+  },
+  {
+    "title": "Months of the Year",
+    "italian": "I mesi dell'anno",
+    "description": "Twelve months, each with its own little symbol.",
+    "category": "routine",
+    "price": "£2.50",
+    "image": "images/months.jpg",
+    "url": "https://www.etsy.com/shop/LittleParole?search_query=months"
+  },
+  {
+    "title": "How Do I Feel?",
+    "italian": "Come mi sento?",
+    "description": "16 feelings, from happy to frustrated, in English and Italian.",
+    "category": "routine",
+    "price": "£2.50",
+    "image": "images/feelings.jpg",
+    "url": "https://www.etsy.com/shop/LittleParole?search_query=feelings"
+  },
+  {
+    "title": "What's the Weather Like?",
+    "italian": "Che tempo fa oggi?",
+    "description": "Sunny, cloudy, stormy, foggy… for the morning weather check.",
+    "category": "routine",
+    "price": "£2.50",
+    "image": "images/weather.jpg",
+    "url": "https://www.etsy.com/shop/LittleParole?search_query=weather"
+  },
+  {
+    "title": "Personalised Picture Name Poster",
+    "italian": "Il poster con il tuo nome",
+    "description": "Your child's initial with a picture from the alphabet, e.g. G is for Giorgio. Made to order.",
+    "category": "gifts",
+    "price": "£5.50",
+    "image": "images/name-picture.jpg",
+    "url": "https://www.etsy.com/listing/4623242030/personalised-name-poster-with-picture",
+    "featured": true
+  },
+  {
+    "title": "Striped Name Poster",
+    "italian": "Poster a righe con nome",
+    "description": "A bold striped initial with your child's name, in a choice of colours. Made to order.",
+    "category": "gifts",
+    "price": "£5.50",
+    "image": "images/name-striped.jpg",
+    "url": "https://www.etsy.com/shop/LittleParole?search_query=name+poster"
+  },
+  {
+    "title": "Checkerboard Name Poster",
+    "italian": "Poster a scacchi con nome",
+    "description": "Pastel checkerboard frame with an initial and name, in a choice of colours. Made to order.",
+    "category": "gifts",
+    "price": "£5.50",
+    "image": "images/name-checkerboard.jpg",
+    "url": "https://www.etsy.com/shop/LittleParole?search_query=checkerboard"
+  },
+  {
+    "title": "Advent Activity Calendar",
+    "italian": "Calendario dell'Avvento",
+    "description": "24 bilingual activity cards, a planner and blank cards to make your own.",
+    "category": "gifts",
+    "price": "£4.50",
+    "image": "images/advent.jpg",
+    "url": "https://www.etsy.com/shop/LittleParole?search_query=advent"
+  },
+  {
+    "title": "Brazilian Portuguese Set",
+    "italian": "Português do Brasil",
+    "description": "Days, months, colours and numbers in Portuguese, paired with English or Italian.",
+    "category": "languages",
+    "price": "£6.50",
+    "image": "images/portuguese.jpg",
+    "url": "https://www.etsy.com/listing/4621066985/brazilian-portuguese-bilingual-posters"
+  }
+]
