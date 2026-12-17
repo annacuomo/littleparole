@@ -38,6 +38,42 @@
     "featured": true
   },
   {
+    "title": "Numbers 0–20",
+    "italian": "I numeri da 0 a 20",
+    "description": "Twenty-one big, colourful numbers with their words in both languages.",
+    "category": "learning",
+    "price": "£2.50",
+    "image": "images/numbers-0-20.jpg",
+    "url": "https://www.etsy.com/listing/4619247508/printable-italian-english-numbers-poster"
+  },
+  {
+    "title": "Colours of the Rainbow",
+    "italian": "I colori dell'arcobaleno",
+    "description": "Seven rainbow bands, each named in English and Italian.",
+    "category": "learning",
+    "price": "£2.50",
+    "image": "images/colours.jpg",
+    "url": "https://www.etsy.com/listing/4619344495/printable-italian-english-colours-poster"
+  },
+  {
+    "title": "Shapes",
+    "italian": "Le forme",
+    "description": "Twelve shapes, from circle to trapezium, in both languages.",
+    "category": "learning",
+    "price": "£2.50",
+    "image": "images/shapes.jpg",
+    "url": "https://www.etsy.com/listing/4619349506/printable-italian-english-shapes-poster"
+  },
+  {
+    "title": "What Time Is It?",
+    "italian": "Che ore sono?",
+    "description": "A clock face with minutes, quarters and half past in English and Italian.",
+    "category": "learning",
+    "price": "£2.50",
+    "image": "images/clock.jpg",
+    "url": "https://www.etsy.com/listing/4619245236/printable-italian-english-clock-poster"
+  },
+  {
     "title": "Numbers 1–10 with Animals",
     "italian": "I numeri dall'1 al 10",
     "description": "The picture-alphabet animals, ready to count.",
