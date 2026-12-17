@@ -168,3 +168,5 @@ h3 { font-size: 1.35rem; }
   .nav-links .short { display: inline; }
   .nav-links { gap: 10px; }
 }
+
+.card[hidden] { display: none; }
